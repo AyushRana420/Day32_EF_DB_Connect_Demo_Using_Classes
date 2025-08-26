@@ -2,7 +2,10 @@
 using EF_DB_Connect_Demo.Models;
 using Microsoft.EntityFrameworkCore;
 
+// Register the DbContext with dependency injection
 var optionsBuilder = new DbContextOptionsBuilder<TrainingContext>();
+
+// Configure the DbContext to use SQL Server
 optionsBuilder.UseSqlServer("Data Source=AYUSHH\\SQLEXPRESS;Initial Catalog=day32;Integrated Security=True;TrustServerCertificate=True;");
 using var context = new TrainingContext(optionsBuilder.Options);
 if (!context.Students.Any())
