@@ -14,16 +14,5 @@ namespace EF_DB_Connect_Demo.Data
         public DbSet<Student> Students { get; set; }
         public DbSet<Trainer> Trainers { get; set; }
         public DbSet<Course> Courses { get; set; }
-
-        // protected override void OnModelCreating(ModelBuilder modelBuilder)
-        // {
-        //     base.OnModelCreating(modelBuilder);
-
-        //     // Configure relationships and constraints if needed
-        //     modelBuilder.Entity<Course>()
-        //         .HasOne(c => c.Trainer)
-        //         .WithMany()
-        //         .HasForeignKey(c => c.TrainerID);
-        // }
     }
 }
